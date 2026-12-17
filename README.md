@@ -18,8 +18,8 @@ This project is an end-to-end Power BI dashboard designed to analyze:
 Key metrics included:
 
 * Total Spend
-* Total Budget
-* Budget Variance
+* Total Allocated Budget
+* Remaining Budget 
 * Budget Used (%)
 * Cost per Square Foot
 
@@ -82,6 +82,5 @@ The model is structured using a star schema to enable efficient filtering, aggre
 
 ## Author
 
-Vladimir Sobur
-Vladimir Sobur – Data Analyst (Power BI | SQL | Data Modeling)
+Vladimir Sobur, Project Controls Data Analyst (Power BI | DAX | Excel | Construction Cost Control)
 
