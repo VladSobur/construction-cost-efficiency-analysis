@@ -63,7 +63,7 @@ The dashboard provides management with a centralized financial monitoring tool t
 ## Data Model
 The dashboard is built using a star schema:
 * **Fact Table**
-  * `Fact_Cost`: stores actual costs and budget data
+  * `Fact_Cost`: stores actual costs and budget data.
 The model is structured using a star schema to enable efficient filtering, aggregation, and scalable reporting across project dimensions.
     
 * **Dimension Tables**
@@ -83,4 +83,7 @@ The model is structured using a star schema to enable efficient filtering, aggre
 ## Author
 
 Vladimir Sobur, Project Controls Data Analyst (Power BI | DAX | Excel | Construction Cost Control)
+
+## Note
+The data is synthetic
 
