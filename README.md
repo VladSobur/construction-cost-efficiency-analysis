@@ -4,7 +4,8 @@
 Power BI dashboard analyzing construction project budget performance, focusing on cost overruns, budget utilization, and financial efficiency across projects. 
 The report highlights projects exceeding budget and provides visibility into financial performance across the portfolio.
 
-<img width="1433" height="799" alt="dashboard-screenshot png" src="https://github.com/user-attachments/assets/4fe29d65-b016-46c3-b045-88be45ae0b4d" />
+<img width="1439" height="808" alt="Project Budget Perfromance   Cost Efficience Dashboard" src="https://github.com/user-attachments/assets/c2d51a0f-632f-448d-bfd6-05b3e233545f" />
+
 
 ## Overview
 This project is an end-to-end Power BI dashboard designed to analyze:
