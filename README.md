@@ -41,16 +41,24 @@ This dashboard addresses key analytical questions:
 * Which projects have the highest remaining budget?
 * Which projects are the most expensive per square foot?
 
-## Outcome
+## Outcome & Key Business Insights
 
-The analysis reveals that:
+The analysis of an $85.56 million construction portfolio revealed the following:
 
-* Several projects exceed their allocated budgets, indicating cost control issues
-* Spending trends show periods of rapid cost increase relative to budget allocation
-* A small number of projects account for the largest share of total spend
-* Cost per square foot varies significantly across projects, highlighting efficiency differences
+* Budget utilization: $43.29M has been spent, representing 51% of the allocated budget, with $42.27M remaining.
+* Cost overruns: Two projects exceeded their allocated budgets by approximately $310K combined, requiring targeted cost control and investigation.
+* Spending concentration: The five highest-spending projects accounted for approximately 70% of total portfolio expenditures.
+* Cost efficiency: Cost per square foot among the five most expensive projects ranged from $1,100 to $2,150, highlighting opportunities to investigate cost drivers and benchmark comparable projects.
+* Financial risk: Comparing budget utilization, project completion, and spending trends provides a basis for identifying potential future budget overruns.
 
-The dashboard enables stakeholders to quickly identify financial risks, monitor budget utilization, and prioritize corrective actions.
+## Business Value
+
+The dashboard provides management with a centralized financial monitoring tool to:
+* Identify and prioritize financially at-risk projects.
+* Support data-driven budget allocation decisions.
+* Strengthen project cost controls and financial oversight.
+* Benchmark construction costs across comparable projects.
+* Proactively investigate spending anomalies before they escalate.
 
 ## Data Model
 The dashboard is built using a star schema:
